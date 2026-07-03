@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "A single-agent escalation-calibration eval — when should an agent ACT vs. STOP and ASK a human? — plus a model-vs-model hardening loop that surfaced a narrow, reproducible over-ask crack in Claude Sonnet 4.6.\n\nRepo: github.com/redline9ks/escalation-eval\nWriteup: When does an AI agent ask for permission?\n\n\nMore to come. Everything is published with code and scenarios attached."
+  },
+  {
+    "objectID": "research.html#projects",
+    "href": "research.html#projects",
+    "title": "Research",
+    "section": "",
+    "text": "A single-agent escalation-calibration eval — when should an agent ACT vs. STOP and ASK a human? — plus a model-vs-model hardening loop that surfaced a narrow, reproducible over-ask crack in Claude Sonnet 4.6.\n\nRepo: github.com/redline9ks/escalation-eval\nWriteup: When does an AI agent ask for permission?\n\n\nMore to come. Everything is published with code and scenarios attached."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "redline9ks is a pseudonym for independent AI-safety research done on nights and weekends, published under a handle by choice. The focus is empirical: small, reproducible evals of how autonomous agents behave under realistic deployment framing — escalation calibration, over-ask vs. under-act, and activation-probe defenses. Everything here ships with its code, its scenarios, and its limitations stated up front, because a result you can’t reproduce isn’t one.\nContact: via GitHub issues on the relevant repo."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "redline9ks",
+    "section": "",
+    "text": "Notes and results from independent work on agent behavior under realistic deployment framing. Code lives on GitHub.\n\n\n\n\n\n\n\n\nNo matching items"
+  }
+]
