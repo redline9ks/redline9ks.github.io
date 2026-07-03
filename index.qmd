@@ -1,0 +1,15 @@
+---
+title: "redline9ks"
+subtitle: "Independent AI safety research — evals, agentic escalation calibration, activation probes."
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  fields: [date, title, description, reading-time]
+  feed: true
+page-layout: full
+title-block-banner: false
+---
+
+Notes and results from independent work on agent behavior under realistic deployment
+framing. Code lives on [GitHub](https://github.com/redline9ks).

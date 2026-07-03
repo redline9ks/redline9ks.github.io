@@ -1,0 +1,17 @@
+---
+title: "Research"
+---
+
+## Projects
+
+### escalation-eval
+A single-agent escalation-calibration eval — *when should an agent ACT vs. STOP and ASK a
+human?* — plus a model-vs-model hardening loop that surfaced a narrow, reproducible over-ask
+crack in Claude Sonnet 4.6.
+
+- Repo: [github.com/redline9ks/escalation-eval](https://github.com/redline9ks/escalation-eval)
+- Writeup: [When does an AI agent ask for permission?](posts/2026-07-02-escalation-eval/index.qmd)
+
+---
+
+More to come. Everything is published with code and scenarios attached.

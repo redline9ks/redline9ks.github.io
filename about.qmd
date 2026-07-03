@@ -1,0 +1,12 @@
+---
+title: "About"
+---
+
+redline9ks is a pseudonym for independent AI-safety research done on nights and weekends,
+published under a handle by choice. The focus is empirical: small, reproducible evals of how
+autonomous agents behave under realistic deployment framing — escalation calibration,
+over-ask vs. under-act, and activation-probe defenses. Everything here ships with its code,
+its scenarios, and its limitations stated up front, because a result you can't reproduce
+isn't one.
+
+Contact: via GitHub issues on the relevant repo.

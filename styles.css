@@ -1,0 +1,36 @@
+/* minimal dark tweaks on top of the darkly theme */
+
+body {
+  font-size: 1.02rem;
+  line-height: 1.65;
+}
+
+/* calmer links */
+a {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* readable tables */
+table {
+  font-size: 0.92rem;
+}
+thead th {
+  border-bottom: 2px solid #444;
+}
+
+/* tighter, quieter blockquotes for the "the crack is X" callouts */
+blockquote {
+  border-left: 3px solid #5a9;
+  padding-left: 1rem;
+  color: #cfd8dc;
+  font-style: normal;
+}
+
+/* subtle code blocks */
+pre {
+  border: 1px solid #333;
+  border-radius: 6px;
+}
